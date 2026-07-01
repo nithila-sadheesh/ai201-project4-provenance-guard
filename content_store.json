@@ -1,0 +1,64 @@
+{
+  "385df7b2-37f4-4ac8-a736-ac408b6fbb39": {
+    "content_id": "385df7b2-37f4-4ac8-a736-ac408b6fbb39",
+    "creator_id": "test-user-1",
+    "classification": "likely_ai",
+    "confidence": 0.528,
+    "combined_likelihood": 0.78,
+    "stylometry_score": 0.743,
+    "llm_score": 0.8,
+    "label": {
+      "variant": "A",
+      "text": "\u26a0\ufe0f Likely AI-generated. Our analysis suggests this text was probably created with the help of AI writing tools (confidence: high, 53%). This is an automated estimate, not a certainty. If you're the creator and disagree, you can appeal this label."
+    },
+    "status": "classified"
+  },
+  "14d2d9a5-096c-400d-b9a9-629d093aa33c": {
+    "content_id": "14d2d9a5-096c-400d-b9a9-629d093aa33c",
+    "creator_id": "test-user-1",
+    "classification": "likely_human",
+    "confidence": 0.604,
+    "combined_likelihood": 0.173,
+    "stylometry_score": 0.122,
+    "llm_score": 0.2,
+    "label": {
+      "variant": "B",
+      "text": "\u2705 Likely human-written. Our analysis found no strong signs of AI generation in this text (confidence: high, 60%). This is an automated estimate, not a guarantee."
+    },
+    "status": "classified"
+  },
+  "94199641-fa86-415e-9c67-08364d763fb2": {
+    "content_id": "94199641-fa86-415e-9c67-08364d763fb2",
+    "creator_id": "test-user-1",
+    "classification": "uncertain",
+    "confidence": 0.069,
+    "combined_likelihood": 0.588,
+    "stylometry_score": 0.193,
+    "llm_score": 0.8,
+    "label": {
+      "variant": "C",
+      "text": "\u2753 Attribution uncertain. Our analysis couldn't confidently determine whether this text was written by a human or AI (confidence: low, 7%). We're showing this honestly rather than guessing. No attribution claim is being made."
+    },
+    "status": "under_review",
+    "appeals": [
+      {
+        "appeal_id": "47120889-d287-4ad0-9c28-8792273b1a3c",
+        "creator_reasoning": "I wrote this myself. I am a non-native English speaker, so my style reads more formal than average, but it is entirely my own work."
+      }
+    ]
+  },
+  "0625ecee-3310-48b7-a642-6ed5a53ba9d8": {
+    "content_id": "0625ecee-3310-48b7-a642-6ed5a53ba9d8",
+    "creator_id": "test-user-1",
+    "classification": "likely_human",
+    "confidence": 0.284,
+    "combined_likelihood": 0.305,
+    "stylometry_score": 0.129,
+    "llm_score": 0.4,
+    "label": {
+      "variant": "C",
+      "text": "\u2753 Attribution uncertain. Our analysis couldn't confidently determine whether this text was written by a human or AI (confidence: low, 28%). We're showing this honestly rather than guessing. No attribution claim is being made."
+    },
+    "status": "classified"
+  }
+}
